@@ -1,0 +1,64 @@
+{
+  "common.retry": "Retry",
+  "common.cancel": "Cancel",
+  "common.clear": "Clear",
+
+  "nav.rates": "Rates",
+  "nav.convert": "Convert",
+  "nav.history": "History",
+
+  "language.title": "Language",
+
+  "settings.title": "Settings",
+  "settings.theme": "Theme",
+  "settings.theme_system": "System",
+  "settings.theme_light": "Light",
+  "settings.theme_dark": "Dark",
+
+  "converter.amount_label": "Amount to Convert",
+  "converter.estimated_amount": "ESTIMATED AMOUNT",
+  "converter.convert_save": "Convert & save",
+  "converter.failed_to_load_rate": "Failed to load rate",
+  "converter.error_title": "Unable to fetch rates",
+  "converter.invalid_number": "Enter a valid number",
+  "converter.amount_positive": "Amount must be greater than zero",
+  "converter.saved_toast": "saved",
+
+  "rates.title": "Market Rates",
+  "rates.live": "Live exchange rates",
+  "rates.last_updated": "Last updated: {date}",
+  "rates.per_base": "per {code}",
+  "rates.none_available": "No rates available for this currency.",
+  "rates.error_title": "Connection failed.",
+
+  "history.recent_activity": "Recent Activity",
+  "history.subtitle": "Your saved currency conversions",
+  "history.clear_all": "Clear All",
+  "history.empty_title": "No conversions yet",
+  "history.empty_subtitle": "Start converting currencies to see your transaction history here.",
+  "history.clear_dialog_title": "Clear history?",
+  "history.clear_dialog_body": "This removes all saved conversions.",
+  "history.rate_prefix": "Rate",
+  "history.error_title": "Failed to load history",
+
+  "errors.network": "No internet connection. Check your network and retry.",
+  "errors.server": "Failed to load exchange rates",
+  "errors.cache": "Could not access local storage",
+  "errors.unknown": "Something went wrong. Please try again.",
+  "errors.api.unsupported_code": "This currency is not supported.",
+  "errors.api.malformed_request": "Malformed request to rates API.",
+  "errors.api.invalid_key": "Invalid API key.",
+  "errors.api.inactive_account": "API account is inactive.",
+  "errors.api.quota_reached": "API request quota reached.",
+
+  "time.just_now": "Just now",
+  "time.minutes_ago": "{count} min ago",
+  "time.hours_ago": "{count} hr ago",
+  "time.yesterday": "Yesterday",
+  "time.days_ago": "{count} days ago",
+
+  "currency.kgs": "Kyrgyzstani Som",
+  "currency.usd": "US Dollar",
+  "currency.eur": "Euro",
+  "currency.rub": "Russian Ruble"
+}

@@ -1,0 +1,64 @@
+{
+  "common.retry": "Повторить",
+  "common.cancel": "Отмена",
+  "common.clear": "Очистить",
+
+  "nav.rates": "Курсы",
+  "nav.convert": "Конвертация",
+  "nav.history": "История",
+
+  "language.title": "Язык",
+
+  "settings.title": "Настройки",
+  "settings.theme": "Тема",
+  "settings.theme_system": "Системная",
+  "settings.theme_light": "Светлая",
+  "settings.theme_dark": "Тёмная",
+
+  "converter.amount_label": "Сумма для конвертации",
+  "converter.estimated_amount": "ОЦЕНОЧНАЯ СУММА",
+  "converter.convert_save": "Конвертировать и сохранить",
+  "converter.failed_to_load_rate": "Не удалось загрузить курс",
+  "converter.error_title": "Не удалось получить курсы",
+  "converter.invalid_number": "Введите корректное число",
+  "converter.amount_positive": "Сумма должна быть больше нуля",
+  "converter.saved_toast": "сохранено",
+
+  "rates.title": "Рыночные курсы",
+  "rates.live": "Актуальные курсы валют",
+  "rates.last_updated": "Обновлено: {date}",
+  "rates.per_base": "за {code}",
+  "rates.none_available": "Нет доступных курсов для этой валюты.",
+  "rates.error_title": "Ошибка подключения.",
+
+  "history.recent_activity": "Недавняя активность",
+  "history.subtitle": "Ваши сохранённые конвертации",
+  "history.clear_all": "Очистить всё",
+  "history.empty_title": "Пока нет конвертаций",
+  "history.empty_subtitle": "Начните конвертировать валюты, чтобы увидеть историю операций здесь.",
+  "history.clear_dialog_title": "Очистить историю?",
+  "history.clear_dialog_body": "Это удалит все сохранённые конвертации.",
+  "history.rate_prefix": "Курс",
+  "history.error_title": "Не удалось загрузить историю",
+
+  "errors.network": "Нет подключения к интернету. Проверьте сеть и повторите попытку.",
+  "errors.server": "Не удалось загрузить курсы валют",
+  "errors.cache": "Не удалось получить доступ к локальному хранилищу",
+  "errors.unknown": "Что-то пошло не так. Попробуйте ещё раз.",
+  "errors.api.unsupported_code": "Эта валюта не поддерживается.",
+  "errors.api.malformed_request": "Некорректный запрос к API курсов.",
+  "errors.api.invalid_key": "Неверный ключ API.",
+  "errors.api.inactive_account": "Учётная запись API неактивна.",
+  "errors.api.quota_reached": "Достигнут лимит запросов к API.",
+
+  "time.just_now": "Только что",
+  "time.minutes_ago": "{count} мин назад",
+  "time.hours_ago": "{count} ч назад",
+  "time.yesterday": "Вчера",
+  "time.days_ago": "{count} дн назад",
+
+  "currency.kgs": "Киргизский сом",
+  "currency.usd": "Доллар США",
+  "currency.eur": "Евро",
+  "currency.rub": "Российский рубль"
+}

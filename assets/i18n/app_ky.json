@@ -1,0 +1,64 @@
+{
+  "common.retry": "Кайталоо",
+  "common.cancel": "Жокко чыгаруу",
+  "common.clear": "Тазалоо",
+
+  "nav.rates": "Курстар",
+  "nav.convert": "Айырбаштоо",
+  "nav.history": "Тарых",
+
+  "language.title": "Тил",
+
+  "settings.title": "Жөндөөлөр",
+  "settings.theme": "Тема",
+  "settings.theme_system": "Системдик",
+  "settings.theme_light": "Жарык",
+  "settings.theme_dark": "Караңгы",
+
+  "converter.amount_label": "Айырбаштоо суммасы",
+  "converter.estimated_amount": "БОЛЖОЛДУУ СУММА",
+  "converter.convert_save": "Айырбаштоо жана сактоо",
+  "converter.failed_to_load_rate": "Курсту жүктөө мүмкүн болбоду",
+  "converter.error_title": "Курстарды алуу мүмкүн болбоду",
+  "converter.invalid_number": "Туура сан киргизиңиз",
+  "converter.amount_positive": "Сумма нөлдөн чоң болушу керек",
+  "converter.saved_toast": "сакталды",
+
+  "rates.title": "Базар курстары",
+  "rates.live": "Жандуу валюта курстары",
+  "rates.last_updated": "Жаңыланган: {date}",
+  "rates.per_base": "{code} үчүн",
+  "rates.none_available": "Бул валюта үчүн курстар жок.",
+  "rates.error_title": "Туташуу үзүлдү.",
+
+  "history.recent_activity": "Акыркы аракеттер",
+  "history.subtitle": "Сакталган валюта айырбаштоолоруңуз",
+  "history.clear_all": "Баарын тазалоо",
+  "history.empty_title": "Азырынча айырбаштоолор жок",
+  "history.empty_subtitle": "Операциялар тарыхын бул жерден көрүү үчүн валюталарды айырбаштай баштаңыз.",
+  "history.clear_dialog_title": "Тарыхты тазалайсызбы?",
+  "history.clear_dialog_body": "Бул бардык сакталган айырбаштоолорду өчүрөт.",
+  "history.rate_prefix": "Курс",
+  "history.error_title": "Тарыхты жүктөө мүмкүн болбоду",
+
+  "errors.network": "Интернет байланышы жок. Тармакты текшерип, кайталаңыз.",
+  "errors.server": "Валюта курстарын жүктөө мүмкүн болбоду",
+  "errors.cache": "Жергиликтүү сактагычка кирүү мүмкүн болбоду",
+  "errors.unknown": "Бир нерсе туура эмес болду. Кайра аракет кылыңыз.",
+  "errors.api.unsupported_code": "Бул валюта колдоого алынбайт.",
+  "errors.api.malformed_request": "Курс API'сине туура эмес суроо-талап.",
+  "errors.api.invalid_key": "API ачкычы жараксыз.",
+  "errors.api.inactive_account": "API эсеби активдүү эмес.",
+  "errors.api.quota_reached": "API суроо-талаптарынын чеги бүттү.",
+
+  "time.just_now": "Азыр эле",
+  "time.minutes_ago": "{count} мүнөт мурун",
+  "time.hours_ago": "{count} саат мурун",
+  "time.yesterday": "Кечээ",
+  "time.days_ago": "{count} күн мурун",
+
+  "currency.kgs": "Кыргыз сому",
+  "currency.usd": "АКШ доллары",
+  "currency.eur": "Евро",
+  "currency.rub": "Орус рубли"
+}
